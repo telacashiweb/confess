@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confession Letter for jami</title>
+    <style>
+        body 
+        {
+            font-family: 'Times New Roman', serif;
+            background: linear-gradient(to bottom, #f5f5dc, #d2b48c);
+            background-image: url('https://via.placeholder.com/200x200/8b4513/ffffff.png?text=♥'), radial-gradient(circle, rgba(255,0,0,0.1) 1px, transparent 1px); /* Brown heart background added - replace with your own image URL */
+            background-repeat: repeat, repeat;
+            background-size: 100px 100px, 20px 20px;
+            background-blend-mode: multiply;
+            color: #5a4a42;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .container 
+        {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 248, 220, 0.95);
+            padding: 30px;  
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            border: 2px solid #8b4513;
+            position: relative;
+        }
+        .container::before 
+        {
+            content: "♥ ♥ ♥";
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            color: #d63384;
+        }
+        h1 
+        {
+            font-family: 'Brush Script MT', cursive;
+            color: #8b0000;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        .letter
+        {
+            display: none;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-top: 20px;
+            font-style: italic;
+        }
+        .letter p:first-child 
+        {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        button 
+        {
+            background: linear-gradient(to bottom, #daa520, #b8860b);
+            color: #fff;
+            border: 2px solid #8b4513;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 18px;
+            font-family: 'Times New Roman', serif;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        button:hover 
+        {
+            background: linear-gradient(to bottom, #b8860b, #daa520);
+            transform: scale(1.05);
+        }
+        img 
+        {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 1px solid #8b4513;
+        }
+        .hearts 
+        {
+            font-size: 30px;
+            color: #d63384;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>A Timeless Confession ♥</h1>
+        <p>Click the button below to unveil my heartfelt words.</p>
+        <button onclick="revealLetter()">Open My Heart</button>
+        <div id="letter" class="letter">
+            <p>Dearest Jami,</p>
+            <p>I just want you to know this quietly, honestly, and with God at the center.
+
+I’ve always cherished you from a distance. These days, I find myself noticing you more than before, and I honestly wonder… how can someone be this gentle and beautiful, without even trying?
+
+At first, I wasn’t sure if what I felt was just infatuation. But as time passed, instead of fading, my feelings grew deeper—calmer, more sincere, more rooted.
+
+Do you remember back then maybe 2024 pa to during the ECS fellowship? Katong naa si Rachelle nisayaw, then padung na ta uli. Katong naa ta sa jeep, that moment when we looked at each other… I kept that memory in my heart. It became something precious to me. Murag didto ko kaingon sa akong hunahuna, “Ikaw najud ni?”
+
+Then came the Christmas party2024 gihapon siguro. Before that day, I prayed to the Lord. I asked Him that if what I was feeling was wrong, or if my heart and mindset weren’t right, that He would keep me away from you. But instead, the situation brought us closer—nagkauban ta sa games, nagkatawa, nagkasinabot. And that moment… the first time I held your hand grabe, Jam. I didn’t know if it was right or wrong to feel that happy.
+
+I questioned myself a lot. Basin immature ra ko? Or selfish? But I realized something—we’re human. We can’t force our feelings to disappear. What we can do is surrender them to God. So I kept asking Him if it was right to feel this way about you.
+
+That’s when I understood: to push these feelings now, or to confess without God’s leading, wouldn’t be right. I don’t want to depend only on my own emotions. I want my decisions to be guided by Him.
+
+So I made a promise to God and to myself that if the time is right, I will let these feelings speak. Not rushed. Not forced.
+
+I don’t want you to be just a woman of my dreams.
+I want you to be a woman of my prayers.
+
+For now, let’s enjoy our season. Let’s seek God first. Siya ang mag-lead sa atong paths. And if it truly is His will that our paths meet again—then why not? Haha.
+
+I really, really like you, Jam. And because of that, I respect your peace, your values, and who you are right now, right here.
+
+This letter isn’t meant to pressure you or change anything. I wrote this just in case one day, by surprise, my heart would speak—but sana wag muna. What I’m choosing now is to focus on serving the Lord.
+
+Because I believe this: it’s only in God that we can truly find each other. And it’s only through Him that we can be molded perfectly, patiently, for the right time.
+
+So for now, let’s focus on fulfilling our purpose in this season. And when the day comes—when God finally shares the hidden heart I entrusted to Him with yours I know the only words we’ll be able to say are:
+
+“Thank You, Lord.”</p>
+            <p>Dare I ask…
+or is it better to leave this in God’s hands,
+where my heart has always placed you?</p>
+            <p><br>--Ciiiriiloo</p>
+            <div class="hearts">♥ ♥ ♥ ♥ ♥</div>
+            <img src="ha.jpg" alt="A vintage romantic image">
+        </div>
+    </div>
+    <script>
+        function revealLetter() 
+        {
+            document.getElementById('letter').style.display = 'block';
+            document.getElementById('letter').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('letter').style.transition = 'opacity 1s';
+                document.getElementById('letter').style.opacity = '1';
+            }, 100);
+        }
+    </script>
+</body>
+</html>
